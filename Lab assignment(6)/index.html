@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Number Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Check Number Assignment</h1>
+
+    <button onclick="checkInput()">Check Number</button>
+
+    <script>
+        function checkNumber(num) {
+            if (num > 0) {
+                alert("Positive number.");
+            }
+            else if (num < 0) {
+                alert("Negative number.");
+            }
+            else {
+                alert("Zero.");
+            }
+        }
+
+        function checkInput() {
+            let num = prompt("Enter a number:");
+
+            if (num !== null && num.trim() !== "" && !isNaN(num)) {
+                checkNumber(Number(num));
+            }
+            else if (num !== null) {
+                alert("Please enter a valid number.");
+            }
+        }
+    </script>
+
+</body>
+</html>

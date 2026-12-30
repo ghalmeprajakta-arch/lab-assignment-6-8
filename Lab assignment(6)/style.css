@@ -1,0 +1,14 @@
+
+body {
+    font-family: Arial;
+    margin: 15px;
+}
+
+h1 {
+    font-size: 30px;
+    color: black;
+}
+
+button {
+    cursor: pointer;
+}
